@@ -1,0 +1,5 @@
+# Local config may contain real production connection names
+ssh-guard.json
+
+node_modules/
+*.log
